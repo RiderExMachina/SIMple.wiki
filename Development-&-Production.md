@@ -29,7 +29,7 @@ Currently, the database is initialized with the following tables:
   - sale_price - The sale price of the item
   - unallocated_quantity - A holdover from the original project
 
-For more information on quick_take_qty, reorder_qty, and restock_qty, see "Features".
+For more information on quick_take_qty, reorder_qty, and restock_qty, see [Features](Features).
 
 - `location`
   Keys
