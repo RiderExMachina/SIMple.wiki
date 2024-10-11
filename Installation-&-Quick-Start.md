@@ -1,3 +1,7 @@
+In order to use SIMple, you will need to have Python installed on your system. The only dependency is Flask, which will be installed by pip.
+
+### Installation Instructions
+
 Clone the git repository:
 
 ``` sourceCode console
